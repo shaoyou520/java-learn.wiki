@@ -1,4 +1,8 @@
-springboot 原理： https://www.cnblogs.com/hjwublog/p/10332042.html
+springboot 原理： 
+https://www.cnblogs.com/hjwublog/p/10332042.html
 https://blog.51cto.com/Saintmm/5544146
 
 https://www.cnblogs.com/dlhjw/p/15063819.html
+
+
+linux：https://github.com/0voice/kernel_new_features/blob/main/cgroups/%E6%96%87%E7%AB%A0/%E5%BD%BB%E5%BA%95%E6%90%9E%E6%87%82%E5%AE%B9%E5%99%A8%E6%8A%80%E6%9C%AF%E7%9A%84%E5%9F%BA%E7%9F%B3%EF%BC%9A%20cgroup.md
