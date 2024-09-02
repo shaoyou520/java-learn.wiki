@@ -11,3 +11,5 @@ linux：https://github.com/0voice/kernel_new_features/blob/main/cgroups/%E6%96%8
 k8scggroup https://blog.csdn.net/qq_34556414/article/details/120654931
 
 /proc/ https://www.cnblogs.com/alantu2018/p/9070918.html
+
+零拷贝：https://www.cnblogs.com/zolmk/p/17535444.html
