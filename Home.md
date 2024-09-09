@@ -17,3 +17,5 @@ k8scggroup https://blog.csdn.net/qq_34556414/article/details/120654931
 零拷贝：https://www.cnblogs.com/zolmk/p/17535444.html
 
 网络：https://www.cnblogs.com/mchina/archive/2012/07/23/2605682.html
+
+sync.map  https://www.cnblogs.com/457220157-FTD/p/14666852.html
